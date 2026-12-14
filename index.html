@@ -37,7 +37,7 @@
     </nav>
     <section id="privasi">
       <h2>Kebijakan privasi</h2>
-      <small>Terakhir diperbarui: 26 Oktober 2026</small>
+      <small>Terakhir diperbarui: 14 Desember 2026</small>
       <p>Typenihon adalah game belajar bahasa Jepang yang dikelola oleh M Ahsan Furqan. Hubungi <a href="mailto:typenihon.support@gmail.com">typenihon.support@gmail.com</a> untuk pertanyaan privasi.</p>
       <h3>Data yang diproses</h3>
       <ul>
@@ -46,11 +46,12 @@
         <li>Perangkat dan notifikasi: token push, platform, bahasa, dan zona waktu jika Anda mengizinkan notifikasi.</li>
         <li>Iklan: Google Mobile Ads dapat memproses pengenal perangkat, alamat IP (termasuk untuk memperkirakan lokasi umum), interaksi aplikasi/iklan, dan diagnostik untuk menampilkan, mengukur, serta melindungi iklan dari penyalahgunaan. Iklan berhadiah bersifat pilihan pemain.</li>
         <li>Data teknis: permintaan jaringan, diagnostik, dan informasi yang diperlukan untuk keamanan serta pengoperasian layanan.</li>
+        <li>Speaking Nihongo (jika digunakan): rekaman suara dikirim sementara untuk transkripsi, lalu teks percakapan diproses untuk membuat balasan dan menilai misi. Ringkasan pendek dan maksimal empat pasang dialog terakhir disimpan dalam sesi yang berlaku 24 jam. Kami tidak menyimpan berkas rekaman mentah sebagai progres. Metrik teknis mencakup jumlah token/karakter, ukuran audio, latensi, serta status pemrosesan tanpa isi rekaman. Jika Anda melaporkan balasan AI, teks balasan dan alasan laporan disimpan untuk peninjauan.</li>
       </ul>
       <h3>Tujuan dan pihak yang memproses</h3>
-      <p>Data digunakan untuk membuat akun, menyimpan progres, menyediakan fitur sosial dan notifikasi, menampilkan iklan, mencegah kecurangan, serta menjaga layanan. Supabase menyediakan autentikasi dan penyimpanan data; Google menyediakan login dan Mobile Ads; Expo serta penyedia notifikasi perangkat menangani pengiriman push. Penyedia tersebut dapat memproses data sesuai kebijakan mereka. Kami tidak menjual data pribadi.</p>
+      <p>Data digunakan untuk membuat akun, menyimpan progres, menyediakan fitur sosial dan notifikasi, menampilkan iklan, mencegah kecurangan, serta menjaga layanan. Supabase menyediakan autentikasi dan penyimpanan data; Google menyediakan login dan Mobile Ads; Expo serta penyedia notifikasi perangkat menangani pengiriman push. Untuk Speaking Nihongo, rekaman dikirim melalui Supabase ke Groq untuk transkripsi; teks percakapan dikirim ke Groq untuk dialog dan evaluasi misi; teks balasan dikirim ke Giggy untuk membuat suara. Penyedia tersebut dapat memproses data sesuai kebijakan mereka. Kami tidak menjual data pribadi.</p>
       <h3>Penyimpanan dan kendali Anda</h3>
-      <p>Data akun dan progres disimpan selama akun aktif, kecuali jika penghapusan diminta atau penyimpanan lebih lama diwajibkan hukum. Anda dapat menolak izin notifikasi melalui perangkat. Permintaan akses, koreksi, atau penghapusan data dapat dikirim melalui email dukungan di atas. Lihat cara menghapus akun di bawah.</p>
+      <p>Data akun dan progres disimpan selama akun aktif, kecuali jika penghapusan diminta atau penyimpanan lebih lama diwajibkan hukum. Sesi Speaking tidak dapat dilanjutkan setelah 24 jam; sesi yang kedaluwarsa dibersihkan otomatis setiap hari. Laporan AI dan metrik teknis dihapus otomatis setelah 90 hari. Anda dapat menolak izin mikrofon atau notifikasi melalui perangkat. Tanpa izin mikrofon, fitur Speaking tidak dapat merekam, tetapi bagian lain game tetap dapat digunakan. Permintaan akses, koreksi, atau penghapusan data dapat dikirim melalui email dukungan di atas. Lihat cara menghapus akun di bawah.</p>
       <h3>Keamanan dan perubahan</h3>
       <p>Koneksi ke layanan menggunakan HTTPS. Tidak ada sistem yang sepenuhnya bebas risiko. Jika kebijakan ini berubah secara penting, versi terbaru dan tanggal pembaruannya akan ditampilkan di halaman ini.</p>
     </section>
@@ -63,7 +64,7 @@
         <li>Kami akan memverifikasi kepemilikan akun melalui alamat email terdaftar. Setelah terverifikasi, kami akan menghapus akun dan data pemain yang terkait, lalu mengirim konfirmasi melalui email.</li>
       </ol>
       <a class="action" href="mailto:typenihon.support@gmail.com?subject=Permintaan%20hapus%20akun%20Typenihon">Kirim permintaan penghapusan</a>
-      <p>Data yang dihapus mencakup profil, progres, statistik dan aktivitas belajar, saldo/item game, riwayat misi, token notifikasi, serta data papan peringkat yang terkait akun. Permintaan yang sudah terverifikasi ditangani paling lambat 30 hari. Data yang wajib dipertahankan karena hukum, keamanan, atau penyelesaian transaksi dapat disimpan hanya selama kewajiban tersebut berlaku; kami akan menjelaskan pengecualian saat merespons permintaan. Cadangan teknis dapat tetap ada sementara sesuai siklus retensi penyedia sebelum terhapus otomatis.</p>
+      <p>Data yang dihapus mencakup profil, progres, statistik dan aktivitas belajar, saldo/item game, sesi Speaking, laporan AI, metrik Speaking, riwayat misi, token notifikasi, serta data papan peringkat yang terkait akun. Permintaan yang sudah terverifikasi ditangani paling lambat 30 hari. Data yang wajib dipertahankan karena hukum, keamanan, atau penyelesaian transaksi dapat disimpan hanya selama kewajiban tersebut berlaku; kami akan menjelaskan pengecualian saat merespons permintaan. Cadangan teknis dapat tetap ada sementara sesuai siklus retensi penyedia sebelum terhapus otomatis.</p>
       <p>Untuk akun tamu tanpa email, gunakan tombol <strong>Minta hapus data akun tamu</strong> pada layar akun selagi aplikasi masih terpasang. Draf email akan menyertakan ID pemain agar kami dapat menelusuri akun. Kami dapat meminta verifikasi tambahan sebelum menghapusnya. Menghapus aplikasi saja tidak otomatis menghapus akun cloud.</p>
     </section>
   </main>
